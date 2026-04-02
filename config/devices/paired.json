@@ -1,0 +1,109 @@
+{
+  "dd4ebbf4e513413d4f455925110cfe260989697f7be029d97632c7018e763027": {
+    "deviceId": "dd4ebbf4e513413d4f455925110cfe260989697f7be029d97632c7018e763027",
+    "publicKey": "jRuH0HTTM_NdfWgzjAzoGuSf_bAcNQ4X--14_zvy-H4",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "C3A87CpM2PqMGgNm3Fyyd3AtnpqGbA00yD79dKFADrQ",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1774948776710
+      }
+    },
+    "createdAtMs": 1774948776710,
+    "approvedAtMs": 1774948776710,
+    "displayName": "agent"
+  },
+  "cddf2298a2938bf316b5f5c1e08f89a97b0565b947f8d867fca3e93d61bc912a": {
+    "deviceId": "cddf2298a2938bf316b5f5c1e08f89a97b0565b947f8d867fca3e93d61bc912a",
+    "publicKey": "IjTpaxq8BH0YSuXNMAURQT9jNIRMWEuX1qTqqkzDBtc",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "172.18.0.1",
+    "tokens": {
+      "operator": {
+        "token": "gjUv5h7n3K4j0twYyvWkjnmK0EP1L3i60lCkcAcCwWI",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1774948916465
+      }
+    },
+    "createdAtMs": 1774948916465,
+    "approvedAtMs": 1774948916465
+  },
+  "f129c4c230f6decc271bc83fd528f1bb0d4b3d2af96caecfee5a5a53df9e71f0": {
+    "deviceId": "f129c4c230f6decc271bc83fd528f1bb0d4b3d2af96caecfee5a5a53df9e71f0",
+    "publicKey": "cYoKUKghVR56Sb6PGuDpbwjESK4tGbYrMqXbLlldlfo",
+    "displayName": "WindowsPC",
+    "platform": "win32",
+    "clientId": "node-host",
+    "clientMode": "node",
+    "role": "node",
+    "roles": [
+      "node"
+    ],
+    "remoteIp": "172.18.0.1",
+    "tokens": {
+      "node": {
+        "token": "gXFsjkV8dEr0ze0emVXRz2rguvZjCgB2VKmVCIzAgBY",
+        "role": "node",
+        "scopes": [],
+        "createdAtMs": 1775104095088
+      }
+    },
+    "createdAtMs": 1775104095088,
+    "approvedAtMs": 1775104095088
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "gateway": {
+    "mode": "local",
+    "bind": "lan",
+    "auth": {
+      "mode": "token",
+      "token": "f5ab973967ee8c0335d9b0faca60bd832f77242be3e6bb37"
+    },
+    "controlUi": {
+      "allowedOrigins": [ "*" ],
+      "dangerouslyDisableDeviceAuth": true
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.3.30",
+    "lastTouchedAt": "2026-04-02T03:57:25.948Z"
+  },
+  "agents": {
+    "defaults": { "model": { "primary": "openai/gpt-5.4" } }
+  },
+  "tools": {
+    "exec": { "host": "node", "node": "WindowsPC", "security": "full" }
+  },
+
+  "mcp": {
+    "servers": {
+      "figma": {
+        "transport": "sse",
+        "url": "https://mcp.figma.com/mcp",
+        "headers": {
+          "Authorization": "Bearer figd_lB0AKOdywPRblJH3VJ3aaNgeU1TJuFsNhxCuanfZa"
+        }
+      }
+    }
+  }
+}

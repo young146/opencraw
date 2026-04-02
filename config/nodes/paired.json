@@ -1,0 +1,23 @@
+{
+  "f129c4c230f6decc271bc83fd528f1bb0d4b3d2af96caecfee5a5a53df9e71f0": {
+    "nodeId": "f129c4c230f6decc271bc83fd528f1bb0d4b3d2af96caecfee5a5a53df9e71f0",
+    "token": "RNEsvuusKac6-dhdi6vZRF0BX1MqZMd6uFyel_Jh2D8",
+    "displayName": "WindowsPC",
+    "platform": "win32",
+    "version": "2026.4.1",
+    "caps": [
+      "system",
+      "browser"
+    ],
+    "commands": [
+      "system.run.prepare",
+      "system.run",
+      "system.which",
+      "browser.proxy"
+    ],
+    "remoteIp": "172.18.0.1",
+    "createdAtMs": 1775104812723,
+    "approvedAtMs": 1775104812723,
+    "lastConnectedAtMs": 1775114806366
+  }
+}

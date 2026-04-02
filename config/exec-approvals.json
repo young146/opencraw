@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "socket": {
+    "path": "/home/node/.openclaw/exec-approvals.sock",
+    "token": "vi5rVETmOXvQi6IZzuoVTGxLx5RBHZsT"
+  },
+  "defaults": {},
+  "agents": {
+    "main": {
+      "allowlist": [
+        {
+          "id": "5ce9c5c8-59e8-493d-ac2f-a2dc295f73ed",
+          "pattern": "/usr/bin/date",
+          "lastUsedAt": 1775037584504
+        },
+        {
+          "id": "25dbcbb4-6d1c-4df7-8a1d-fac8dd766648",
+          "pattern": "/usr/bin/git",
+          "lastUsedAt": 1775037617352
+        },
+        {
+          "id": "d9fbf917-3f03-4c08-bc8c-5dd4469e1146",
+          "pattern": "/usr/bin/find",
+          "lastUsedAt": 1775038776605
+        },
+        {
+          "id": "c0003a46-097e-4fcc-a0fe-505ed873a627",
+          "pattern": "/usr/bin/sort",
+          "lastUsedAt": 1775038776608
+        }
+      ]
+    }
+  }
+}
